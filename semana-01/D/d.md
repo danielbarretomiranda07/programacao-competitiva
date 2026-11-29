@@ -1,4 +1,4 @@
-# Missing Number
+# Mex Grid Construction
 
 ## Problema
 Your task is to construct an $n×n$ grid where each square has the smallest nonnegative integer that does not appear to the left on the same row or above on the same column.
@@ -14,7 +14,7 @@ Passar por todo elemento da matriz. Unir os elementos que ja apareceram na linha
 ## Resolução
 
 ```python
-n = int(input())
+n = int(input())    
 
 vet = [[0] * n for _ in range(n)]
 
