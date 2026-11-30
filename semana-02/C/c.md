@@ -12,6 +12,10 @@ The first line contains number $n$ ($1 \le n \le 10^5$). The following $n$ lines
 
 Print $n$ lines, which are system responses to the requests: `OK` in case of successful registration, or a prompt with a new name, if the requested name is already taken.
 
+## Pensamento
+
+Utilizando o map, fiz um dicionário no qual a chave é o nome da entrada e o contador é a quantidade de vezes que ela apareceu. Caso ela não tenha aparecido antes, cria o valor no dicionário e imprime OK; caso já tenha aparecido, soma mais um ao contador da palavra e imprime a palavra + o valor.
+
 ## Resolução
 
 ### C++
