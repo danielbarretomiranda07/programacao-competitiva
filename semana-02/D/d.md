@@ -59,21 +59,20 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    vector<int> ent(2);
-    cin >> ent[0] >> ent[1];
+    int n, m;
 
     int x;
 
-    while (ent[0] != 0 && ent[1] != 0) {
+    while (cin >> n >> m && (n != 0 || m != 0)) {
         set<int> c_n;
         set<int> c_m;
 
-        for (int i = 0; i < ent[0]; i++) {
+        for (int i = 0; i < n; i++) {
             cin >> x;
             c_n.insert(x);
         }
         
-        for (int i = 0; i < ent[1]; i++) {
+        for (int i = 0; i < m; i++) {
             cin >> x;
             c_m.insert(x);
         }
@@ -82,8 +81,6 @@ int main() {
         set_intersection(c_n.begin(), c_n.end(), c_m.begin(), c_m.end(), inserter(inters, inters.begin()));
 
         cout << inters.size() << "\n";
-
-        cin >> ent[0] >> ent[1];
     }
 }
 ```
