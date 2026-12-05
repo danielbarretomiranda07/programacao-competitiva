@@ -14,12 +14,8 @@ int main() {
     for (long long i = 0; i < n; i++) {
         cin >> s;
 
-        if (conjunto.count(s) == 0) {
-            conjunto[s]++;
-            cout << "OK" << "\n";
-        } else {
-            cout << s << conjunto[s] << "\n"; 
-            conjunto[s]++;
-        }
+        if (conjunto.count(s) == 0) cout << "OK" << "\n";
+        else cout << s << conjunto[s] << "\n"; 
+        conjunto[s]++;
     }
 }

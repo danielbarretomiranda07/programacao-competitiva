@@ -17,15 +17,17 @@ int main() {
             cin >> x;
             c_n.insert(x);
         }
+
+        int ans = 0;
         
         for (int i = 0; i < m; i++) {
             cin >> x;
-            c_m.insert(x);
+            if (c_n.count(x)) ans++;
         }
 
         set<int> inters;
         set_intersection(c_n.begin(), c_n.end(), c_m.begin(), c_m.end(), inserter(inters, inters.begin()));
 
-        cout << inters.size() << "\n";
+        cout << ans << "\n";
     }
 }
