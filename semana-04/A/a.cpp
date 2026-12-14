@@ -7,11 +7,12 @@ int main() {
 
     ll N, Y;
     cin >> N >> Y;
+    Y /= 1000;
 
-    for (int x = 0; x <= N; x++) {
-        for (int y = 0; y <= (N - x); y++) {
-            int z = N - x - y;
-            if ((z <= Y) && (1000*(z + 5*y + 10*x) == Y)) {
+    for (ll x = 0; x <= N; x++) {
+        for (ll y = 0; y <= (N - x); y++) {
+            ll z = N - x - y;
+            if ((z + 5*y + 10*x) == Y) {
                 cout << x << " " << y << " " << z << "\n";
                 return 0;
             }
