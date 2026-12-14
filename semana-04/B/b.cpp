@@ -8,12 +8,12 @@ int main() {
     ll N, b;
     cin >> N;
 
-    pair<ll,ll> melhor = {0, 0};
+    pair<ll,ll> melhor = {1, N};
 
     for (ll a = 1; a*a <= N; a++) {
         if (N % a == 0) {
             b = N / a;
-            if ((a == 1) || (b < melhor.second)) {
+            if (b < melhor.second) {
                 melhor.first = a;
                 melhor.second = b;
             }
