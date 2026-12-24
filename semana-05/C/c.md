@@ -1,3 +1,5 @@
+# Buy an Integer 
+
 ## Problem Statement
 
 Takahashi has come to an integer shop to buy an integer.

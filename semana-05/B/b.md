@@ -1,3 +1,5 @@
+# Snuke Festival 
+
 ## Problem Statement
 
 The season for Snuke Festival has come again this year. First of all, Ringo will perform a ritual to summon Snuke. For the ritual, he needs an altar, which consists of three parts, one in each of the three categories: upper, middle and lower.
